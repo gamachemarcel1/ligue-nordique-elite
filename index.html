@@ -1,301 +1,39 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ligue Nordique Élite</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101d35"><title>Ligue Nordique Élite | Saison 2026-2027</title>
 <style>
-:root {
-  --navy:#101d35;
-  --blue:#1b3155;
-  --red:#d8323e;
-  --light:#f2f5f9;
-  --white:#fff;
-  --text:#17243a;
-}
-*{box-sizing:border-box}
-body{
-  margin:0;
-  font-family:Arial,Helvetica,sans-serif;
-  background:var(--light);
-  color:var(--text);
-}
-header{
-  background:var(--navy);
-  color:white;
-  padding:20px 5%;
-  border-bottom:5px solid var(--red);
-}
-.top{
-  max-width:1150px;
-  margin:auto;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:15px;
-}
-.logo{
-  display:flex;
-  align-items:center;
-  gap:12px;
-}
-.emblem{
-  background:var(--red);
-  width:52px;height:52px;
-  border-radius:12px;
-  display:grid;
-  place-items:center;
-  font-size:27px;
-}
-.logo h1{font-size:22px;margin:0}
-.logo small{color:#bdc9dc;letter-spacing:2px}
-nav{display:flex;gap:20px;flex-wrap:wrap}
-nav a{
-  color:white;text-decoration:none;
-  font-size:14px;font-weight:bold;
-}
-nav a:hover{color:#ff6570}
-.hero{
-  background:linear-gradient(120deg,#101d35,#263f65);
-  color:white;
-  padding:55px 5%;
-}
-.hero-inner{max-width:1150px;margin:auto}
-.hero-label{
-  color:#ff6670;
-  font-weight:bold;letter-spacing:3px;
-}
-.hero h2{font-size:clamp(32px,6vw,55px);margin:14px 0}
-.hero p{color:#d2dbea;font-size:17px;max-width:600px;line-height:1.6}
-.season{
-  display:inline-block;
-  background:var(--red);
-  padding:10px 17px;
-  border-radius:5px;
-  font-weight:bold;
-  margin-top:10px;
-}
-.container{max-width:1150px;margin:auto;padding:35px 5%}
-.section-title{
-  display:flex;align-items:center;gap:12px;
-  margin-bottom:20px;
-}
-.section-title:before{
-  content:"";width:6px;height:30px;
-  background:var(--red);border-radius:4px;
-}
-.section-title h2{margin:0;font-size:25px}
-.grid{
-  display:grid;
-  grid-template-columns:2fr 1fr;
-  gap:25px;
-}
-.panel{
-  background:white;border-radius:12px;
-  padding:20px;
-  box-shadow:0 3px 15px #15243a0c;
-  margin-bottom:25px;
-  overflow:hidden;
-}
-.panel h3{margin-top:0}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th{
-  background:var(--navy);color:white;
-  padding:12px 7px;text-align:center;
-}
-td{padding:12px 7px;text-align:center;border-bottom:1px solid #e7ebf1}
-td:nth-child(2){text-align:left;font-weight:bold}
-tr:nth-child(even){background:#f7f9fc}
-.team-number{color:#7a8799;width:30px}
-.points{color:var(--red);font-weight:bold}
-.match{
-  border:1px solid #e7ebf1;
-  border-radius:9px;padding:15px;
-  margin-bottom:12px;
-}
-.match-date{color:#78869a;font-size:12px;font-weight:bold}
-.match-teams{
-  display:flex;justify-content:space-between;
-  align-items:center;margin-top:12px;
-  font-weight:bold;gap:8px;
-}
-.vs{color:var(--red);font-size:12px}
-.team-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:15px;
-}
-.team-card{
-  background:white;padding:18px;
-  border-radius:10px;text-align:center;
-  border-bottom:3px solid var(--red);
-  box-shadow:0 3px 12px #15243a0c;
-}
-.team-icon{font-size:30px}
-.team-card h3{font-size:16px;margin:9px 0 4px}
-.team-card small{color:#7a8799}
-.notice{
-  background:#e9eef6;border-left:4px solid var(--red);
-  padding:14px;border-radius:5px;
-  font-size:13px;color:#526078;
-}
-footer{
-  background:var(--navy);color:white;
-  text-align:center;padding:30px 15px;
-  margin-top:25px;
-}
-footer p{color:#b9c6d9;font-size:13px}
-@media(max-width:750px){
-  .top{align-items:flex-start;flex-direction:column}
-  nav{gap:15px}
-  .grid{grid-template-columns:1fr}
-  .team-grid{grid-template-columns:repeat(2,1fr)}
-  .panel{padding:12px}
-  table{font-size:12px}
-  td,th{padding:10px 4px}
-}
-@media(max-width:380px){
-  .team-grid{grid-template-columns:1fr}
-}
-</style>
-</head>
+:root{--navy:#101d35;--blue:#203b63;--red:#d8323c;--ice:#eef3f8;--ink:#172338;--muted:#65748a;--line:#dce4ed;--white:#fff;--gold:#e7b84b}*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:var(--ink);font:15px/1.5 Arial,Helvetica,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.topbar{background:var(--navy);color:#fff;padding:12px 18px}.wrap{width:min(1180px,94%);margin:auto}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.5px}.logo{width:43px;height:43px;border-radius:12px;background:var(--red);display:grid;place-items:center;font-weight:1000;font-size:18px;box-shadow:inset 0 0 0 3px #ffffff35}.brand small{display:block;color:#cbd5e3;font-weight:500;font-size:11px;letter-spacing:2px}.nav{display:flex;gap:7px;overflow:auto;padding:12px 0}.nav button{border:1px solid #ffffff2b;background:#ffffff10;color:white;border-radius:20px;padding:8px 13px;white-space:nowrap}.nav button.active,.nav button:hover{background:var(--red);border-color:var(--red)}.hero{background:linear-gradient(115deg,#101d35,#203b63 70%,#31547d);color:white;padding:34px 0 30px;position:relative;overflow:hidden}.hero:after{content:'LNE';position:absolute;right:3%;top:-42px;font-size:190px;font-weight:1000;color:#ffffff09;pointer-events:none}.eyebrow{color:#ff9da3;font-weight:800;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(30px,5vw,54px);line-height:1.04;margin:8px 0}.hero p{color:#d6e0ee;max-width:600px;margin:10px 0 18px}.pill{display:inline-block;background:#ffffff18;border:1px solid #ffffff35;border-radius:30px;padding:6px 12px;font-size:12px}.content{padding:24px 0 50px}.page{display:none}.page.active{display:block}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:0 0 16px}.section-head h2{margin:0;color:var(--navy);font-size:25px}.section-head p{margin:3px 0 0;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:17px;box-shadow:0 5px 18px #17233808}.stat{border-top:4px solid var(--red)}.stat strong{display:block;font-size:30px;color:var(--navy)}.stat span{color:var(--muted);font-size:13px}.team-card{display:flex;align-items:center;gap:12px}.team-mark{width:48px;height:48px;flex:none;border-radius:13px;background:var(--blue);color:white;display:grid;place-items:center;font-weight:900}.team-card h3{margin:0;font-size:16px}.team-card p{margin:2px 0;color:var(--muted);font-size:13px}.table-wrap{overflow:auto;background:white;border:1px solid var(--line);border-radius:14px}table{border-collapse:collapse;width:100%;min-width:620px}th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);font-size:13px}th{background:#edf2f7;color:#526176;text-transform:uppercase;letter-spacing:.6px;font-size:11px}tr:last-child td{border-bottom:0}.rank{font-weight:900;color:var(--red)}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.field label{display:block;font-size:12px;font-weight:800;color:#526176;margin-bottom:4px}.field input,.field select,.field textarea,.search{width:100%;border:1px solid var(--line);border-radius:9px;padding:10px;background:white;color:var(--ink)}.field textarea{min-height:90px}.btn{border:0;border-radius:9px;padding:10px 15px;background:var(--red);color:white;font-weight:800}.btn.secondary{background:var(--navy)}.btn.light{background:#e9eef5;color:var(--navy)}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.muted{color:var(--muted)}.tag{display:inline-block;border-radius:20px;padding:3px 8px;background:#edf2f7;color:#42536b;font-size:11px;font-weight:800}.score{font-weight:900;color:var(--navy);font-size:17px}.news-item{border-left:4px solid var(--red);padding:4px 0 4px 13px;margin:12px 0}.news-item h3{margin:0 0 3px}.news-item p{margin:0;color:var(--muted);font-size:13px}.footer{background:var(--navy);color:#cbd5e3;padding:22px 0;font-size:12px}.empty{padding:25px;text-align:center;color:var(--muted)}.notice{background:#fff7e4;border:1px solid #f0d99d;color:#71551b;padding:12px;border-radius:10px;font-size:13px;margin-bottom:15px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.two{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.hero{padding:27px 0}.hero:after{font-size:120px;top:0}.form-grid{grid-template-columns:1fr}}@media(max-width:460px){.grid{grid-template-columns:1fr}.topbar{padding:10px}.brand{font-size:14px}}
+</style></head>
 <body>
-
-<header>
-  <div class="top">
-    <div class="logo">
-      <div class="emblem">🏒</div>
-      <div>
-        <h1>LIGUE NORDIQUE ÉLITE</h1>
-        <small>LE HOCKEY À SON MEILLEUR</small>
-      </div>
-    </div>
-    <nav>
-      <a href="#accueil">Accueil</a>
-      <a href="#classement">Classement</a>
-      <a href="#matchs">Matchs</a>
-      <a href="#equipes">Équipes</a>
-    </nav>
-  </div>
-</header>
-
-<section class="hero" id="accueil">
-  <div class="hero-inner">
-    <div class="hero-label">BIENVENUE DANS LA LIGUE</div>
-    <h2>LA PASSION DU<br>HOCKEY NORDIQUE.</h2>
-    <p>
-      Découvrez une ligue de hockey fictive réunissant
-      12 équipes, des joueurs talentueux et une compétition
-      intense tout au long de la saison.
-    </p>
-    <div class="season">SAISON 2026-2027</div>
-  </div>
-</section>
-
-<main class="container">
-
-  <section id="classement">
-    <div class="section-title"><h2>Classement général</h2></div>
-    <div class="panel">
-      <h3>Saison régulière</h3>
-      <div style="overflow-x:auto">
-        <table>
-          <thead>
-            <tr>
-              <th>#</th><th>Équipe</th><th>MJ</th>
-              <th>V</th><th>D</th><th>PTS</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>1</td><td>Québec Nordiques</td><td>20</td><td>15</td><td>5</td><td class="points">30</td></tr>
-            <tr><td>2</td><td>Montréal Titans</td><td>20</td><td>14</td><td>6</td><td class="points">28</td></tr>
-            <tr><td>3</td><td>Halifax Mariners</td><td>20</td><td>13</td><td>7</td><td class="points">26</td></tr>
-            <tr><td>4</td><td>Ottawa Lynx</td><td>20</td><td>12</td><td>8</td><td class="points">24</td></tr>
-            <tr><td>5</td><td>Rimouski Blizzard</td><td>20</td><td>11</td><td>9</td><td class="points">22</td></tr>
-            <tr><td>6</td><td>Toronto Royals</td><td>20</td><td>10</td><td>10</td><td class="points">20</td></tr>
-            <tr><td>7</td><td>Moncton Falcons</td><td>20</td><td>10</td><td>10</td><td class="points">20</td></tr>
-            <tr><td>8</td><td>Winnipeg Wolves</td><td>20</td><td>9</td><td>11</td><td class="points">18</td></tr>
-            <tr><td>9</td><td>Calgary Mustangs</td><td>20</td><td>8</td><td>12</td><td class="points">16</td></tr>
-            <tr><td>10</td><td>Saguenay Lynx</td><td>20</td><td>7</td><td>13</td><td class="points">14</td></tr>
-            <tr><td>11</td><td>Edmonton Storm</td><td>20</td><td>6</td><td>14</td><td class="points">12</td></tr>
-            <tr><td>12</td><td>Fredericton Hawks</td><td>20</td><td>5</td><td>15</td><td class="points">10</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <div class="grid">
-    <section id="matchs">
-      <div class="section-title"><h2>Prochains matchs</h2></div>
-      <div class="panel">
-        <div class="match">
-          <div class="match-date">12 DÉCEMBRE 2026</div>
-          <div class="match-teams">
-            <span>🏒 Québec</span><span class="vs">VS</span><span>Montréal</span>
-          </div>
-        </div>
-        <div class="match">
-          <div class="match-date">12 DÉCEMBRE 2026</div>
-          <div class="match-teams">
-            <span>🏒 Halifax</span><span class="vs">VS</span><span>Ottawa</span>
-          </div>
-        </div>
-        <div class="match">
-          <div class="match-date">13 DÉCEMBRE 2026</div>
-          <div class="match-teams">
-            <span>🏒 Rimouski</span><span class="vs">VS</span><span>Toronto</span>
-          </div>
-        </div>
-        <div class="match">
-          <div class="match-date">13 DÉCEMBRE 2026</div>
-          <div class="match-teams">
-            <span>🏒 Moncton</span><span class="vs">VS</span><span>Winnipeg</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <aside>
-      <div class="section-title"><h2>La ligue</h2></div>
-      <div class="panel">
-        <h3>12 équipes</h3>
-        <p>Une compétition fictive qui rassemble des villes de partout au pays.</p>
-        <h3>Une seule ambition</h3>
-        <p>Remporter le championnat et soulever la Coupe Nordique!</p>
-        <div class="notice">
-          Toutes les équipes, statistiques et rencontres présentées sont fictives.
-        </div>
-      </div>
-    </aside>
-  </div>
-
-  <section id="equipes">
-    <div class="section-title"><h2>Nos équipes</h2></div>
-    <div class="team-grid">
-      <div class="team-card"><div class="team-icon">🏒</div><h3>Québec Nordiques</h3><small>Québec</small></div>
-      <div class="team-card"><div class="team-icon">🛡️</div><h3>Montréal Titans</h3><small>Montréal</small></div>
-      <div class="team-card"><div class="team-icon">⚓</div><h3>Halifax Mariners</h3><small>Halifax</small></div>
-      <div class="team-card"><div class="team-icon">🐈</div><h3>Ottawa Lynx</h3><small>Ottawa</small></div>
-      <div class="team-card"><div class="team-icon">❄️</div><h3>Rimouski Blizzard</h3><small>Rimouski</small></div>
-      <div class="team-card"><div class="team-icon">👑</div><h3>Toronto Royals</h3><small>Toronto</small></div>
-      <div class="team-card"><div class="team-icon">🦅</div><h3>Moncton Falcons</h3><small>Moncton</small></div>
-      <div class="team-card"><div class="team-icon">🐺</div><h3>Winnipeg Wolves</h3><small>Winnipeg</small></div>
-      <div class="team-card"><div class="team-icon">🐎</div><h3>Calgary Mustangs</h3><small>Calgary</small></div>
-      <div class="team-card"><div class="team-icon">🐈</div><h3>Saguenay Lynx</h3><small>Saguenay</small></div>
-      <div class="team-card"><div class="team-icon">🌩️</div><h3>Edmonton Storm</h3><small>Edmonton</small></div>
-      <div class="team-card"><div class="team-icon">🦅</div><h3>Fredericton Hawks</h3><small>Fredericton</small></div>
-    </div>
-  </section>
-
-</main>
-
-<footer>
-  <h3>🏒 LIGUE NORDIQUE ÉLITE</h3>
-  <p>Le hockey à son meilleur.</p>
-  <p>© 2026 Ligue Nordique Élite — Ligue fictive indépendante</p>
-</footer>
-
-</body>
-</html>
+<header class="topbar"><div class="wrap"><div class="brand"><div class="logo">LNE</div><div>LIGUE NORDIQUE ÉLITE<small>LE HOCKEY À SA FAÇON</small></div></div><nav class="nav" id="nav"><button class="active" data-page="home">Accueil</button><button data-page="standings">Classement</button><button data-page="schedule">Calendrier</button><button data-page="teams">Équipes</button><button data-page="players">Joueurs</button><button data-page="news">Actualités</button><button data-page="playoffs">Séries</button><button data-page="admin">Gestion</button></nav></div></header>
+<section class="hero"><div class="wrap"><div class="eyebrow">SAISON OFFICIELLE FICTIVE · 2026–2027</div><h1>La passion. La rivalité.<br>La Coupe Nordique.</h1><p>Bienvenue dans la Ligue Nordique Élite, une ligue de hockey entièrement fictive où chaque match compte et où les rivalités se construisent sur la glace.</p><span class="pill">12 équipes · 2 conférences · Une seule coupe</span></div></section>
+<main class="wrap content">
+<section class="page active" id="home"><div class="section-head"><div><h2>Tableau de bord</h2><p>Les faits saillants de la saison LNE.</p></div></div><div class="grid" id="homeStats"></div><div class="grid two" style="margin-top:15px"><div class="card"><h3>🏆 Classement — Top 5</h3><div id="topFive"></div><div class="actions"><button class="btn light" data-go="standings">Voir le classement complet</button></div></div><div class="card"><h3>📅 Prochains matchs</h3><div id="nextGames"></div><div class="actions"><button class="btn light" data-go="schedule">Voir le calendrier</button></div></div></div><div class="card" style="margin-top:15px"><h3>📰 À la une</h3><div id="homeNews"></div></div></section>
+<section class="page" id="standings"><div class="section-head"><div><h2>Classement général</h2><p>Les points sont calculés automatiquement à partir des résultats enregistrés.</p></div></div><div class="table-wrap"><table><thead><tr><th>#</th><th>Équipe</th><th>MJ</th><th>V</th><th>DP</th><th>D</th><th>BP</th><th>BC</th><th>PTS</th></tr></thead><tbody id="standingsBody"></tbody></table></div></section>
+<section class="page" id="schedule"><div class="section-head"><div><h2>Calendrier et résultats</h2><p>Horaire fictif de la saison 2026–2027.</p></div></div><div id="gamesList"></div></section>
+<section class="page" id="teams"><div class="section-head"><div><h2>Les 12 équipes</h2><p>Découvrez les clubs de la Ligue Nordique Élite.</p></div></div><div class="grid" id="teamsGrid"></div></section>
+<section class="page" id="players"><div class="section-head"><div><h2>Joueurs</h2><p>Effectifs fictifs et statistiques individuelles.</p></div></div><input class="search" id="playerSearch" placeholder="Rechercher un joueur, une équipe ou une position…"><div class="table-wrap" style="margin-top:12px"><table><thead><tr><th>Joueur</th><th>Équipe</th><th>#</th><th>Position</th><th>B</th><th>P</th><th>PTS</th></tr></thead><tbody id="playersBody"></tbody></table></div></section>
+<section class="page" id="news"><div class="section-head"><div><h2>Actualités LNE</h2><p>Nouvelles et annonces de la ligue.</p></div></div><div id="newsList"></div></section>
+<section class="page" id="playoffs"><div class="section-head"><div><h2>Les séries éliminatoires</h2><p>La route vers la Coupe Nordique.</p></div></div><div class="notice">Les séries éliminatoires seront activées lorsque la saison régulière sera terminée. Le tableau ci-dessous présente le format prévu.</div><div class="grid two"><div class="card"><h3>Format des séries</h3><p>Les 8 meilleures équipes du classement général accèdent aux séries. Chaque ronde est disputée au meilleur de 7 matchs.</p><p><span class="tag">Quarts de finale</span> <span class="tag">Demi-finales</span> <span class="tag">Finale</span></p></div><div class="card"><h3>🏆 Coupe Nordique</h3><p>Le trophée ultime remis aux champions de la Ligue Nordique Élite.</p><div style="font-size:48px;text-align:center">🏆</div><p class="muted" style="text-align:center">Champion 2026–2027 : à déterminer</p></div></div></section>
+<section class="page" id="admin"><div class="section-head"><div><h2>Centre de gestion</h2><p>Ajoutez des résultats et des nouvelles à votre ligue.</p></div></div><div class="notice"><b>Important :</b> cette version sauvegarde les changements dans le navigateur de cet appareil seulement. Pour que les modifications soient visibles par tous les visiteurs, il faudra ensuite connecter une base de données et un accès administrateur sécurisé.</div><div class="grid two"><div class="card"><h3>➕ Ajouter un résultat</h3><form id="resultForm"><div class="form-grid"><div class="field"><label>Équipe locale</label><select id="homeTeam" required></select></div><div class="field"><label>Équipe visiteuse</label><select id="awayTeam" required></select></div><div class="field"><label>Buts — locale</label><input id="homeScore" type="number" min="0" max="30" required></div><div class="field"><label>Buts — visiteuse</label><input id="awayScore" type="number" min="0" max="30" required></div><div class="field"><label>Date</label><input id="gameDate" type="date" required></div></div><div class="actions"><button class="btn" type="submit">Enregistrer le résultat</button></div></form></div><div class="card"><h3>📰 Publier une nouvelle</h3><form id="newsForm"><div class="field"><label>Titre</label><input id="newsTitle" required maxlength="100"></div><div class="field" style="margin-top:9px"><label>Texte</label><textarea id="newsText" required maxlength="600"></textarea></div><div class="actions"><button class="btn" type="submit">Publier</button></div></form></div></div><div class="card" style="margin-top:15px"><h3>Outils</h3><p class="muted">Les données sont enregistrées localement dans ce navigateur.</p><div class="actions"><button class="btn secondary" id="resetBtn" type="button">Réinitialiser les données de démonstration</button></div></div></section>
+</main><footer class="footer"><div class="wrap">© 2026 Ligue Nordique Élite · Ligue fictive créée pour le plaisir du hockey.</div></footer>
+<script>
+'use strict';
+const TEAMS=[['QUE','Québec Nordiques','Québec','Colisée Boréal','Nord'],['MTL','Montréal Voltigeurs','Montréal','Aréna du Centre','Est'],['LEVIS','Lévis Corsaires','Lévis','Aréna des Navigateurs','Est'],['RIM','Rimouski Marées','Rimouski','Dôme Maritime','Est'],['SAG','Saguenay Lynx','Saguenay','Pavillon des Lynx','Nord'],['TRO','Trois-Rivières Forge','Trois-Rivières','Aréna de la Forge','Est'],['SHB','Sherbrooke Phénix','Sherbrooke','Palais du Phénix','Est'],['GAT','Gatineau Aigles','Gatineau','Centre des Aigles','Ouest'],['OTT','Ottawa Royals','Ottawa','Royal Arena','Ouest'],['MON','Mont-Laurier Montagnards','Mont-Laurier','Aréna des Sommets','Nord'],['CHI','Chicoutimi Boréals','Chicoutimi','Aréna des Glaces','Nord'],['BAI','Baie-Comeau Harfangs','Baie-Comeau','Centre du Harfang','Nord']];
+const FIRST=['Alexandre','Nathan','Mathieu','Thomas','Samuel','Émile','William','Antoine','Félix','Olivier','Jacob','Liam'];const LAST=['Gagnon','Tremblay','Bouchard','Roy','Côté','Gauthier','Morin','Pelletier','Fortin','Lavoie','Bergeron','Simard'];
+function makePlayers(){let a=[];TEAMS.forEach((t,i)=>{for(let j=0;j<8;j++){let pos=j<3?'AV':j<5?'DEF':'G';a.push({name:FIRST[(i+j)%12]+' '+LAST[(i*2+j)%12],team:t[0],number:j+7,position:pos,goals:pos==='G'?0:(i*3+j*2)%15,assists:pos==='G'?0:(i+j*4)%18})}});return a}
+function initial(){return {games:[{date:'2026-12-10',home:'QUE',away:'MTL',hs:null,as:null},{date:'2026-12-11',home:'LEVIS',away:'RIM',hs:null,as:null},{date:'2026-12-12',home:'SAG',away:'TRO',hs:null,as:null},{date:'2026-12-13',home:'SHB',away:'GAT',hs:null,as:null},{date:'2026-12-14',home:'OTT',away:'MON',hs:null,as:null},{date:'2026-12-15',home:'CHI',away:'BAI',hs:null,as:null},{date:'2026-12-01',home:'QUE',away:'LEVIS',hs:4,as:2},{date:'2026-12-02',home:'MTL',away:'RIM',hs:3,as:3},{date:'2026-12-03',home:'SAG',away:'CHI',hs:2,as:5},{date:'2026-12-04',home:'TRO',away:'SHB',hs:1,as:4}],news:[{title:'La saison 2026–2027 est lancée !',text:'Les douze formations de la LNE sont prêtes à se disputer la toute première Coupe Nordique.',date:'2026-12-08'},{title:'Québec démarre en force',text:'Les Nordiques ont signé une victoire convaincante dans leur premier match de la saison.',date:'2026-12-07'}],players:makePlayers()}}
+let data;try{data=JSON.parse(localStorage.getItem('lneData'))||initial()}catch(e){data=initial()}function save(){localStorage.setItem('lneData',JSON.stringify(data))}const teamName=id=>(TEAMS.find(t=>t[0]===id)||[])[1]||id;const el=id=>document.getElementById(id);const fmt=d=>new Date(d+'T12:00:00').toLocaleDateString('fr-CA',{day:'numeric',month:'long',year:'numeric'});
+function standings(){let s=TEAMS.map(t=>({id:t[0],name:t[1],gp:0,w:0,ot:0,l:0,gf:0,ga:0,pts:0}));data.games.filter(g=>g.hs!==null&&g.as!==null).forEach(g=>{let h=s.find(x=>x.id===g.home),a=s.find(x=>x.id===g.away);if(!h||!a)return;h.gp++;a.gp++;h.gf+=g.hs;h.ga+=g.as;a.gf+=g.as;a.ga+=g.hs;if(g.hs>g.as){h.w++;h.pts+=2;a.l++}else if(g.as>g.hs){a.w++;a.pts+=2;h.l++}else{h.ot++;a.ot++;h.pts++;a.pts++}});return s.sort((a,b)=>b.pts-a.pts||(b.gf-b.ga)-(a.gf-a.ga)||b.gf-a.gf)}
+function render(){let s=standings();el('homeStats').innerHTML=`<div class="card stat"><strong>${TEAMS.length}</strong><span>Équipes dans la ligue</span></div><div class="card stat"><strong>${data.games.filter(g=>g.hs!==null).length}</strong><span>Matchs joués</span></div><div class="card stat"><strong>${data.games.filter(g=>g.hs===null).length}</strong><span>Matchs à venir</span></div>`;el('topFive').innerHTML=s.slice(0,5).map((t,i)=>`<p>${i+1}. <b>${t.name}</b><span style="float:right"><b>${t.pts}</b> pts</span></p>`).join('');let next=data.games.filter(g=>g.hs===null).sort((a,b)=>a.date.localeCompare(b.date)).slice(0,4);el('nextGames').innerHTML=next.length?next.map(g=>`<p><b>${teamName(g.home)}</b> vs <b>${teamName(g.away)}</b><br><small class="muted">${fmt(g.date)}</small></p>`).join(''):'<p class="muted">Aucun match à venir.</p>';el('homeNews').innerHTML=data.news.slice(0,2).map(newsHtml).join('');el('standingsBody').innerHTML=s.map((t,i)=>`<tr><td class="rank">${i+1}</td><td><b>${t.name}</b></td><td>${t.gp}</td><td>${t.w}</td><td>${t.ot}</td><td>${t.l}</td><td>${t.gf}</td><td>${t.ga}</td><td><b>${t.pts}</b></td></tr>`).join('');el('gamesList').innerHTML=[...data.games].sort((a,b)=>a.date.localeCompare(b.date)).map(g=>`<div class="card" style="margin-bottom:9px;display:flex;justify-content:space-between;align-items:center;gap:10px"><div><b>${teamName(g.home)}</b> <span class="muted">c.</span> <b>${teamName(g.away)}</b><div class="muted" style="font-size:12px">${fmt(g.date)}</div></div><div class="score">${g.hs===null?'À venir':g.hs+' – '+g.as}</div></div>`).join('');el('teamsGrid').innerHTML=TEAMS.map(t=>`<div class="card team-card"><div class="team-mark">${t[0].slice(0,3)}</div><div><h3>${t[1]}</h3><p>${t[2]} · ${t[3]}</p><span class="tag">Conférence ${t[4]}</span></div></div>`).join('');renderPlayers();el('newsList').innerHTML=data.news.map(newsHtml).join('')||'<div class="empty">Aucune nouvelle publiée.</div>';}
+function newsHtml(n){return `<article class="news-item"><h3>${escapeHtml(n.title)}</h3><p>${escapeHtml(n.text)}</p><small class="muted">${fmt(n.date)}</small></article>`}function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function renderPlayers(){let q=(el('playerSearch').value||'').toLowerCase();el('playersBody').innerHTML=data.players.filter(p=>(p.name+' '+teamName(p.team)+' '+p.position).toLowerCase().includes(q)).map(p=>`<tr><td><b>${escapeHtml(p.name)}</b></td><td>${teamName(p.team)}</td><td>${p.number}</td><td>${p.position}</td><td>${p.goals}</td><td>${p.assists}</td><td><b>${p.goals+p.assists}</b></td></tr>`).join('')}
+function fillTeams(){['homeTeam','awayTeam'].forEach(id=>el(id).innerHTML=TEAMS.map(t=>`<option value="${t[0]}">${t[1]}</option>`).join(''));el('awayTeam').selectedIndex=1}
+function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'})}
+el('nav').addEventListener('click',e=>{let b=e.target.closest('button[data-page]');if(b)show(b.dataset.page)});document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));el('playerSearch').addEventListener('input',renderPlayers);
+el('resultForm').addEventListener('submit',e=>{e.preventDefault();let home=el('homeTeam').value,away=el('awayTeam').value,hs=Number(el('homeScore').value),as=Number(el('awayScore').value),date=el('gameDate').value;if(home===away){alert('Choisissez deux équipes différentes.');return}data.games.push({date,home,away,hs,as});save();e.target.reset();fillTeams();render();alert('Résultat enregistré dans ce navigateur.');});
+el('newsForm').addEventListener('submit',e=>{e.preventDefault();data.news.unshift({title:el('newsTitle').value.trim(),text:el('newsText').value.trim(),date:new Date().toISOString().slice(0,10)});save();e.target.reset();render();alert('Nouvelle publiée.');});el('resetBtn').addEventListener('click',()=>{if(confirm('Réinitialiser les résultats et nouvelles de démonstration?')){data=initial();save();render();}});fillTeams();render();
+</script></body></html>
